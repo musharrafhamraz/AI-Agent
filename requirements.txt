@@ -1,0 +1,12 @@
+# Core dependencies
+pyqt5
+langchain
+langchain-core
+langchain-groq
+langchain-mcp-adapters
+langgraph
+python-dotenv
+
+# Additional dependencies that might be needed
+requests
+asyncio
